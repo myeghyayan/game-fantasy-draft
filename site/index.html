@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fantasy Game Draft</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23e5322d'/><path d='M9 7h14v6a7 7 0 0 1-14 0zM14 19h4v4h4v3H10v-3h4z' fill='white'/></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#standings" id="brand">Fantasy Game Draft</a>
+  <nav id="nav" aria-label="Main"></nav>
+  <select id="year" aria-label="Season"></select>
+</header>
+<main id="app"><p class="empty">Loading the league…</p></main>
+<footer>Game data and images from <a href="https://rawg.io">RAWG</a>. Metacritic scores as reported on <a href="https://en.wikipedia.org">Wikipedia</a>. <span id="checked"></span></footer>
+<dialog id="dlg"></dialog>
+<dialog id="finale"></dialog>
+<div id="reveal" role="status" hidden></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

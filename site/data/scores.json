@@ -1,0 +1,824 @@
+{
+ "checkedAt": "2026-12-23T04:39:38+00:00",
+ "games": {
+  "0ffeefae-1438-4a8a-b7e1-d41b278c1615": {
+   "title": "Grand Theft Auto VI",
+   "released": "2026-11-19",
+   "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
+   "mc": null
+  },
+  "136a5981-ca9a-4167-8d00-fe54322bfa73": {
+   "title": "Doom: The Dark Ages",
+   "released": "2025-05-15",
+   "image": "https://media.rawg.io/media/games/018/01897340a06b9ed8e92ed1cc1b1eecb9.jpg",
+   "mc": "https://www.metacritic.com/game/doom-the-dark-ages/",
+   "article": "Doom: The Dark Ages",
+   "older": false,
+   "platforms": {
+    "PC": 85,
+    "PS5": 83,
+    "XSXS": 85
+   }
+  },
+  "a7acd7f5-9728-4816-8ccf-18457108dc99": {
+   "title": "Monster Hunter Wilds",
+   "released": "2025-02-27",
+   "image": "https://media.rawg.io/media/games/91b/91b4edd8fecf88b2b5ca0752321382ee.jpg",
+   "mc": null,
+   "article": "Monster Hunter Wilds",
+   "older": false,
+   "platforms": {
+    "PS5": 88,
+    "Win": 88,
+    "XSXS": 90
+   }
+  },
+  "cc6683b0-315d-4b6f-96c6-43e5976395ac": {
+   "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+   "released": "2025-02-21",
+   "image": "https://media.rawg.io/media/games/23e/23e3803318123533db02a2fceb3d3e54.jpg",
+   "mc": "https://www.metacritic.com/game/like-a-dragon-pirate-yakuza-in-hawaii",
+   "article": "Like a Dragon: Pirate Yakuza in Hawaii",
+   "older": false,
+   "platforms": {
+    "PS5": 79,
+    "Win": 81,
+    "XSXS": 87
+   }
+  },
+  "5cdfea50-35d5-4ca1-8fd0-aacab5441fae": {
+   "title": "Xenoblade Chronicles X: Definitive Edition",
+   "article": "Xenoblade Chronicles X",
+   "older": true,
+   "platforms": {
+    "WIIU": 84,
+    "NS": 87,
+    "NS2": 79
+   }
+  },
+  "4d3c09a7-cc6f-4e0a-ab4c-1a731be0ae63": {
+   "title": "Pokémon Legends: Z-A",
+   "released": "2025-10-16",
+   "image": "https://media.rawg.io/media/games/845/84559a11f5ee0c73f23a4e3016cf7cba.jpg",
+   "mc": null,
+   "article": "Pokémon Legends: Z-A",
+   "older": false,
+   "platforms": {
+    "NS": 70,
+    "NS2": 78
+   }
+  },
+  "b65a710b-a27f-47fd-af51-700a72b50f63": {
+   "title": "Professeur Layton and The New World of Steam",
+   "released": null,
+   "image": "https://media.rawg.io/media/screenshots/8a1/8a1f80e6593c4db4bbf5644051d1f1e7.jpg",
+   "mc": null
+  },
+  "08e37132-59c2-489d-873f-ed3a5e024093": {
+   "title": "Fable",
+   "released": "2027-02-23",
+   "image": "https://media.rawg.io/media/games/e06/e06a04ece5555c8c15a7c68e22649f0c.jpg",
+   "mc": null
+  },
+  "3d83d255-eee4-46a9-b119-fffb25f3736b": {
+   "title": "Shinobi: Art of Vengeance",
+   "released": "2025-08-29",
+   "image": "https://media.rawg.io/media/games/315/315d9e69af46bd985ed2dee284a8c0ac.jpg",
+   "mc": null,
+   "article": "Shinobi: Art of Vengeance",
+   "older": false,
+   "platforms": {
+    "NS": 85,
+    "PC": 86,
+    "PS5": 87,
+    "XSXS": 87
+   }
+  },
+  "e00962c2-7e97-49ed-aee2-c434d92489a6": {
+   "title": "Hades II",
+   "released": "2025-09-25",
+   "image": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg",
+   "mc": null,
+   "article": "Hades II",
+   "older": false,
+   "platforms": {
+    "PC": 94,
+    "NS2": 95,
+    "NS": 98
+   }
+  },
+  "9d016945-a3c5-4967-a73c-f2dcd108c9be": {
+   "title": "The Midnight Walk",
+   "released": "2025-05-07",
+   "image": "https://media.rawg.io/media/games/9fe/9fe45a0666b9a866c43a3ad670da9d45.jpg",
+   "mc": "https://www.metacritic.com/game/the-midnight-walk/",
+   "article": "The Midnight Walk",
+   "older": false,
+   "platforms": {
+    "PC": 79,
+    "PS5": 77
+   }
+  },
+  "de1914fb-a90f-44ca-bc3b-136eff36ee0a": {
+   "title": "Dreams of Another",
+   "released": "2025-10-09",
+   "image": "https://media.rawg.io/media/screenshots/532/5328666d1e96018e7a61b30fecb8f0ae.jpg",
+   "mc": null
+  },
+  "63c2d179-9803-4700-a9a4-dba5374512d1": {
+   "title": "Metal Gear Solid Delta: Snake Eater",
+   "released": "2025-08-28",
+   "image": "https://media.rawg.io/media/games/1c0/1c0548b761f7c4e4c0da71172b3362bf.jpg",
+   "mc": null,
+   "article": "Metal Gear Solid Delta: Snake Eater",
+   "older": false,
+   "platforms": {
+    "PC": 83,
+    "PS5": 85,
+    "XSXS": 83
+   }
+  },
+  "4a62e8f9-5abd-46c6-baa3-e03c4931b274": {
+   "title": "Forza Horizon 5",
+   "released": "2021-11-08",
+   "image": "https://media.rawg.io/media/games/082/082365507ff04d456c700157072d35db.jpg",
+   "mc": "https://www.metacritic.com/game/forza-horizon-5/",
+   "article": "Forza Horizon 5",
+   "older": true,
+   "platforms": {
+    "PC": 91,
+    "XSXS": 92,
+    "PS5": 92
+   }
+  },
+  "bb9e0db4-bca3-4d4e-a319-4d8bb191446b": {
+   "title": "Split Fiction",
+   "released": "2025-03-06",
+   "image": "https://media.rawg.io/media/games/02a/02ac22b3b90717dabaa535640c38534c.jpg",
+   "mc": "https://www.metacritic.com/game/split-fiction/",
+   "article": "Split Fiction",
+   "older": false,
+   "platforms": {
+    "PS5": 91,
+    "PC": 90,
+    "NS2": 89,
+    "XSXS": 93
+   }
+  },
+  "317b1687-02a4-44f6-8bef-7de3d9c8241c": {
+   "title": "Ghost of Yotei",
+   "released": "2025-10-02",
+   "image": "https://media.rawg.io/media/games/30b/30b195c2321d763f807366967ffad793.jpg",
+   "mc": "https://www.metacritic.com/game/ghost-of-yotei/",
+   "article": "Ghost of Yōtei",
+   "older": false,
+   "platforms": {
+    "All": 86
+   }
+  },
+  "fdf4c490-ae92-408b-8128-6144e8d35d24": {
+   "title": "Clair Obscur: Expedition 33",
+   "released": "2025-04-24",
+   "image": "https://media.rawg.io/media/games/466/4667f17fdee9ebbcea2049e54f8e2b96.jpg",
+   "mc": "https://www.metacritic.com/game/clair-obscur-expedition-33/",
+   "article": "Clair Obscur: Expedition 33",
+   "older": false,
+   "platforms": {
+    "PS5": 92,
+    "PC": 91,
+    "XSXS": 91
+   }
+  },
+  "8958ad90-8515-401b-8987-492e01911569": {
+   "title": "Death Stranding 2: On The Beach",
+   "released": "2025-06-26",
+   "image": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg",
+   "mc": "https://www.metacritic.com/game/death-stranding-2-on-the-beach/",
+   "article": "Death Stranding 2: On the Beach",
+   "older": false,
+   "platforms": {
+    "All": 89
+   }
+  },
+  "659d49a8-242a-4fc3-a0f4-78619b9e73b3": {
+   "title": "Hell is Us",
+   "released": "2025-09-03",
+   "image": "https://media.rawg.io/media/games/60b/60b7561ab47a7c0853ae983d419b47cb.jpg",
+   "mc": "https://www.metacritic.com/game/hell-is-us/",
+   "article": "Hell Is Us",
+   "older": false,
+   "platforms": {
+    "PC": 78,
+    "PS5": 77,
+    "XSXS": 78
+   }
+  },
+  "2fc4605d-02f9-4ac9-9dd2-c0f9ef3b0979": {
+   "title": "Ninja Gaiden 4",
+   "released": "2025-10-21",
+   "image": "https://media.rawg.io/media/games/9e8/9e8752c9e8ee0b5030b2851558506ecb.jpg",
+   "mc": null,
+   "article": "Ninja Gaiden 4",
+   "older": false,
+   "platforms": {
+    "PC": 82,
+    "PS5": 79,
+    "XSXS": 82
+   }
+  },
+  "81c8e1b0-66cb-4c6b-bcc0-ed64a8167113": {
+   "title": "South of Midnight",
+   "released": "2025-04-08",
+   "image": "https://media.rawg.io/media/games/734/73451dc0abd013bee5b7d88faaacec11.jpg",
+   "mc": null,
+   "article": "South of Midnight",
+   "older": false,
+   "platforms": {
+    "PC": 75,
+    "XSXS": 78
+   }
+  },
+  "e21eefd1-2560-46cb-8d2c-96d07138cc59": {
+   "title": "MLB the Show 25",
+   "article": "MLB The Show 25",
+   "older": false
+  },
+  "072b3542-4b3f-4793-9e39-7d3abb113c80": {
+   "title": "Lost Soul Aside",
+   "released": "2025-08-28",
+   "image": "https://media.rawg.io/media/games/247/24729748f277156a9f6a80c6c829a668.jpg",
+   "mc": null,
+   "article": "Lost Soul Aside",
+   "older": false,
+   "platforms": {
+    "PC": 55,
+    "PS5": 62
+   }
+  },
+  "22a98b5a-318a-45e7-8c08-6416cf202a10": {
+   "title": "2XKO",
+   "released": "2026-01-20",
+   "image": null,
+   "mc": null
+  },
+  "0c0f0249-9b3c-40ee-a8cf-ff41ef3e793b": {
+   "title": "Elden Ring Nightreign",
+   "released": "2025-05-30",
+   "image": "https://media.rawg.io/media/games/a14/a143ef815d323a3000840fc774d834c7.jpg",
+   "mc": null,
+   "article": "Elden Ring Nightreign",
+   "older": false,
+   "platforms": {
+    "PC": 79,
+    "PS5": 77,
+    "XSXS": 84
+   }
+  },
+  "372275de-01e6-48f2-b362-e9d3d01b5096": {
+   "title": "Mario Kart World",
+   "released": "2025-06-05",
+   "image": "https://media.rawg.io/media/games/1b8/1b8e007c36040ae1f5762a62ba2faeab.jpg",
+   "mc": null,
+   "article": "Mario Kart World",
+   "older": false,
+   "platforms": {
+    "All": 86
+   }
+  },
+  "3cd55a40-d5ea-4725-9e3a-0eeaecbb7a80": {
+   "title": "Metroid Prime 4: Beyond",
+   "released": "2025-12-04",
+   "image": "https://media.rawg.io/media/games/de7/de7678219604a2e47fae734699f4444c.jpeg",
+   "mc": null,
+   "article": "Metroid Prime 4: Beyond",
+   "older": false,
+   "platforms": {
+    "NS2": 78
+   }
+  },
+  "6de6bd2e-0a9e-4863-8c56-16c64af97867": {
+   "title": "Shadow Labyrinth",
+   "released": "2025-07-17",
+   "image": "https://media.rawg.io/media/games/522/5227ddcdde2134c176630fa0af86e684.jpg",
+   "mc": null,
+   "article": "Shadow Labyrinth",
+   "older": false,
+   "platforms": {
+    "PS5": 68,
+    "XSXS": 70,
+    "PC": 64,
+    "NS": 73,
+    "NS2": 65
+   }
+  },
+  "bfc725ee-b22d-48cd-8f9b-56499a3c72fa": {
+   "title": "The Outer Worlds 2",
+   "released": "2025-10-29",
+   "image": "https://media.rawg.io/media/games/021/021d48108ec99947d8f09dc6abe3f980.jpg",
+   "mc": "https://www.metacritic.com/game/xbox-series-x/the-outer-worlds-2",
+   "article": "The Outer Worlds 2",
+   "older": false,
+   "platforms": {
+    "PC": 81,
+    "PS5": 79,
+    "XSXS": 83
+   }
+  },
+  "0e262cde-44b9-46a8-baf0-0c949a27334c": {
+   "title": "Indiana Jones and the Great Circle",
+   "released": "2024-12-09",
+   "image": "https://media.rawg.io/media/games/824/824c0f8d6a591ef5828d7546664fc87c.jpg",
+   "mc": "https://www.metacritic.com/game/indiana-jones-and-the-great-circle/",
+   "article": "Indiana Jones and the Great Circle",
+   "older": true,
+   "platforms": {
+    "PC": 87,
+    "XSXS": 86,
+    "PS5": 88
+   }
+  },
+  "c4603823-cd09-4631-a11c-f1d85918e5d0": {
+   "title": "Onimusha 2: Samurai's Destiny (Remaster)",
+   "released": "2025-05-23",
+   "image": "https://media.rawg.io/media/screenshots/89a/89a693cf30b2dd35e7c446e8d1a88b7c.jpg",
+   "mc": null,
+   "article": "Onimusha 2: Samurai's Destiny",
+   "older": true,
+   "platforms": {
+    "All": 84
+   }
+  },
+  "307ddab2-fb7d-4b53-9c7d-d8fe7183ceab": {
+   "title": "Lost Records: Bloom & Rage",
+   "released": "2025-02-17",
+   "image": "https://media.rawg.io/media/games/54d/54d79ca74d26dcad1b96c4222e8830af.jpg",
+   "mc": "https://www.metacritic.com/game/playstation-5/lost-records-bloom-rage-tape-1",
+   "article": "Lost Records: Bloom & Rage",
+   "older": false,
+   "platforms": {
+    "PS5  Tape 1": 75,
+    "Tape 2": 69,
+    "Win  Tape 1": 84,
+    "XSXS  Tape 1": 81
+   }
+  },
+  "8cfdb95f-82ed-4b7d-b904-9c4a111334e4": {
+   "title": "Borderlands 4",
+   "released": "2025-09-12",
+   "image": "https://media.rawg.io/media/games/9cc/9ccb59a7c634091bc8a9b7978d4dc322.jpg",
+   "mc": null,
+   "article": "Borderlands 4",
+   "older": false,
+   "platforms": {
+    "PC": 81,
+    "PS5": 78,
+    "XSXS": 90
+   }
+  },
+  "d813196c-98c1-4d61-87bb-38d4ed9e59a0": {
+   "title": "Hollow Knight: Silksong",
+   "released": "2025-09-04",
+   "image": "https://media.rawg.io/media/games/27c/27cd8b7dead05a870f8a514a9a1915ad.jpg",
+   "mc": null,
+   "article": "Hollow Knight: Silksong",
+   "older": false,
+   "platforms": {
+    "PC": 90,
+    "PS5": 92,
+    "XSXS": 90,
+    "NS2": 91,
+    "NS": 94
+   }
+  },
+  "6378accb-e382-4b31-a2ca-3d858d3f2d52": {
+   "title": "Manor Lords",
+   "released": "2024-04-26",
+   "image": "https://media.rawg.io/media/screenshots/885/8853972ba3d2baa7270cda2fed3ddc06.jpg",
+   "mc": "https://www.metacritic.com/game/manor-lords/"
+  },
+  "6ba3ef94-33b0-433b-8958-ac4176a1acc2": {
+   "title": "Assassin's Creed Shadows",
+   "released": "2025-03-20",
+   "image": "https://media.rawg.io/media/games/526/526881e0f5f8c1550e51df3801f96ea3.jpg",
+   "mc": "https://www.metacritic.com/game/assassins-creed-shadows/",
+   "article": "Assassin's Creed Shadows",
+   "older": false,
+   "platforms": {
+    "PC": 79,
+    "PS5": 81,
+    "XSXS": 85,
+    "NS2": 80
+   }
+  },
+  "1bb495ae-b1b9-4662-b34c-ab0b445ce5c8": {
+   "title": "Grand Theft Auto VI",
+   "released": "2026-11-19",
+   "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
+   "mc": null,
+   "article": "Grand Theft Auto VI",
+   "older": false,
+   "platforms": {
+    "PS5": 98,
+    "XSXS": 99
+   }
+  },
+  "e8ee0aaf-d35b-406c-8d75-bb78043d7152": {
+   "title": "Nioh 3",
+   "released": "2026-02-06",
+   "image": "https://media.rawg.io/media/games/18f/18f1e09f98c9a0e822b616d68d73c956.jpg",
+   "mc": null,
+   "article": "Nioh 3",
+   "older": false,
+   "platforms": {
+    "PC": 85,
+    "PS5": 86
+   }
+  },
+  "ea2e0fdb-a9a1-41a6-9048-79618c21f16a": {
+   "title": "Pragmata",
+   "released": "2026-04-17",
+   "image": "https://media.rawg.io/media/games/9b2/9b20adbf00491d56ad6793654067f2fd.jpg",
+   "mc": null,
+   "article": "Pragmata",
+   "older": false,
+   "platforms": {
+    "NS2": 89,
+    "PC": 88,
+    "PS5": 85,
+    "XSXS": 87
+   }
+  },
+  "64063da0-330c-4668-a497-f60fcf4724b5": {
+   "title": "Halo Campaign Evolved",
+   "released": "2026-07-28",
+   "image": "https://media.rawg.io/media/screenshots/c44/c445c015eb08b156eed3f047f9718508.jpg",
+   "mc": null,
+   "article": "Halo: Campaign Evolved",
+   "older": false,
+   "platforms": {
+    "PC": 77,
+    "PS5": 80,
+    "XSXS": 81
+   }
+  },
+  "13fc86c4-7ff6-445f-938c-63152a5e5c6f": {
+   "title": "Marathon",
+   "released": "2026-03-05",
+   "image": "https://media.rawg.io/media/games/cab/cabc7cd14f1d9829c37d3bd2bec16c4a.jpg",
+   "mc": null,
+   "article": "Marathon (2026 video game)",
+   "older": false,
+   "platforms": {
+    "PC": 81,
+    "PS5": 81,
+    "XSXS": 83
+   }
+  },
+  "05c6f181-2317-4e11-b11d-4019228b1227": {
+   "title": "Gears of War: E-Day",
+   "released": "2026-10-06",
+   "image": "https://media.rawg.io/media/games/c85/c85991ad8164824715377e603a2d7693.jpg",
+   "mc": null,
+   "article": "Gears of War: E-Day",
+   "older": false,
+   "platforms": {
+    "PC": 83,
+    "XSXS": 87
+   }
+  },
+  "6f28c521-5a9b-4020-8e95-a80c5ed6fb1c": {
+   "title": "2XKO",
+   "released": "2026-01-20",
+   "image": null,
+   "mc": null,
+   "article": "2XKO",
+   "older": false,
+   "platforms": {
+    "PC": 81,
+    "PS5": 78
+   }
+  },
+  "ee4bd90e-b5f4-481c-8aea-3742d084d906": {
+   "title": "MLB The Show 26",
+   "article": "MLB The Show 26",
+   "older": false,
+   "platforms": {
+    "PS5": 73
+   }
+  },
+  "bdae5d2f-394e-45f6-9e14-94bc6217de1b": {
+   "title": "Diablo 4 Lord of Hatred"
+  },
+  "696dce6f-05d6-4060-b570-21ec609fb1f0": {
+   "title": "Yakuza Kiwami 3 & Dark Ties",
+   "released": "2026-02-12",
+   "image": "https://media.rawg.io/media/games/910/9101d577869a5c24675b80f58d4be72c.jpg",
+   "mc": null,
+   "article": "Yakuza Kiwami 3 & Dark Ties",
+   "older": false,
+   "platforms": {
+    "NS2": 76,
+    "PS5": 74,
+    "Win": 73,
+    "XSXS": 79
+   }
+  },
+  "82120e66-0a24-452f-96b5-f4c9a78094a2": {
+   "title": "Yoshi and the Mysterious Book",
+   "released": "2026-05-21",
+   "image": "https://media.rawg.io/media/games/25a/25a256ab63823d3ed3eea8207730d074.jpg",
+   "mc": null,
+   "article": "Yoshi and the Mysterious Book",
+   "older": false,
+   "platforms": {
+    "All": 80
+   }
+  },
+  "1ad27ce5-9c15-4418-9585-e0b1b924ee4d": {
+   "title": "Pokémon Pokopia",
+   "released": "2026-03-05",
+   "image": "https://media.rawg.io/media/games/67a/67a161425e620772ba69c3caa8f48a95.jpg",
+   "mc": null,
+   "article": "Pokémon Pokopia",
+   "older": false,
+   "platforms": {
+    "All": 89
+   }
+  },
+  "30d53ffd-a1c4-4448-a2d6-3a912c63ec56": {
+   "title": "Resident Evil 9: Requiem",
+   "released": "2026-02-27",
+   "image": "https://media.rawg.io/media/games/ed6/ed613937e113a4d43fa0db771e527a2f.jpg",
+   "mc": null,
+   "article": "Resident Evil Requiem",
+   "older": false,
+   "platforms": {
+    "NS2": 90,
+    "PC": 92,
+    "PS5": 89,
+    "XSXS": 93
+   }
+  },
+  "4eae725f-977a-4986-a030-5644aa3ae834": {
+   "title": "Saros",
+   "released": "2026-04-30",
+   "image": "https://media.rawg.io/media/games/be8/be86ee5cf3a427c784efec1661f9b194.jpg",
+   "mc": null,
+   "article": "Saros (video game)",
+   "older": false,
+   "platforms": {
+    "All": 87
+   }
+  },
+  "2d4ce028-e9e9-4dae-b5b9-b704b40ba5c5": {
+   "title": "Control Resonant",
+   "released": "2026-09-23",
+   "image": "https://media.rawg.io/media/games/bfc/bfc7b45c6e9d3e21bb1c613c16c088f2.jpeg",
+   "mc": null,
+   "article": "Control Resonant",
+   "older": false,
+   "platforms": {
+    "PC": 83,
+    "PS5": 83,
+    "XSXS": 82
+   }
+  },
+  "1210fd90-f7dc-4f44-8741-0e0ceafe8a86": {
+   "title": "Marvel's Wolverine",
+   "released": "2026-09-15",
+   "image": "https://media.rawg.io/media/games/28d/28d61be51ec0411e24c28f71122dcaaf.jpeg",
+   "mc": "https://www.metacritic.com/game/marvels-wolverine/",
+   "article": "Marvel's Wolverine",
+   "older": false,
+   "platforms": {
+    "All": 75
+   }
+  },
+  "8d51b25f-8a0f-4c4c-8ceb-8312764c3967": {
+   "title": "The Duskbloods",
+   "released": null,
+   "image": null,
+   "mc": null
+  },
+  "eba6d7a3-e27b-4ec7-89cb-b248a474c83c": {
+   "title": "Fire Emblem: Fortunes Weaving"
+  },
+  "b1715b46-5b56-4582-98c4-6cf9a62b1d3e": {
+   "title": "Ace Combat 8: Wings of Theve",
+   "released": "2026-10-02",
+   "image": "https://media.rawg.io/media/games/541/541d6c97a674635d68ea3d19737f090b.jpg",
+   "mc": null,
+   "article": "Ace Combat 8: Wings of Theve",
+   "older": false,
+   "platforms": {
+    "PC": 86,
+    "PS5": 88,
+    "XSXS": 88
+   }
+  },
+  "d0a69346-3665-4e3a-b90a-729271d3eb2c": {
+   "title": "Onimusha: Way Of The Sword",
+   "released": "2026-09-04",
+   "image": "https://media.rawg.io/media/games/48e/48ea2f7adb60615d658887899ffe4d1f.jpg",
+   "mc": null,
+   "article": "Onimusha: Way of the Sword",
+   "older": false,
+   "platforms": {
+    "NS2": 90,
+    "PC": 83,
+    "PS5": 85,
+    "XSXS": 83
+   }
+  },
+  "7ae1c5bd-1f5f-4d54-ac2b-ca779db66e09": {
+   "title": "Phantom Blade Zero",
+   "released": "2026-10-29",
+   "image": "https://media.rawg.io/media/games/25f/25f536a977488f12ef8a6d013e50fda1.jpg",
+   "mc": null,
+   "article": "Phantom Blade Zero",
+   "older": false,
+   "platforms": {
+    "PC": 88,
+    "PS5": 86
+   }
+  },
+  "5af19d73-50de-4f6b-b8d1-af8d1eb88071": {
+   "title": "Mortal Shell II",
+   "released": "2026-08-20",
+   "image": "https://media.rawg.io/media/games/c86/c8696c763ec825c6e4d49efbf2635a26.jpg",
+   "mc": null,
+   "article": "Mortal Shell II",
+   "older": false,
+   "platforms": {
+    "PC": 82,
+    "PS5": 84,
+    "XSXS": 83
+   }
+  },
+  "1ac610b6-527d-4079-8650-e4b13eb9db45": {
+   "title": "Zero Parades: For Dead Spies",
+   "released": "2026-05-21",
+   "image": "https://media.rawg.io/media/games/52b/52bc4034309ecefe64b25e4c75a6b525.jpg",
+   "mc": null,
+   "article": "Zero Parades: For Dead Spies",
+   "older": false,
+   "platforms": {
+    "All": 83
+   }
+  },
+  "7cf79ab1-960d-412e-ae14-f0e137728201": {
+   "title": "Cairn",
+   "released": "2026-01-28",
+   "image": "https://media.rawg.io/media/games/e13/e1395f34907fdcc9da63e72e24d868f8.jpg",
+   "mc": null,
+   "article": "Cairn (video game)",
+   "older": false,
+   "platforms": {
+    "PC": 85,
+    "PS5": 83
+   }
+  },
+  "8e8b5c03-5ac1-4265-925d-742a7ff4395e": {
+   "title": "Super Meat Boy 3D",
+   "released": "2026-03-31",
+   "image": "https://media.rawg.io/media/games/c2c/c2c5edfcb59726a4dbda093e08639b2d.jpg",
+   "mc": null,
+   "article": "Super Meat Boy 3D",
+   "older": false,
+   "platforms": {
+    "NS2": 73,
+    "PC": 75,
+    "PS5": 63,
+    "XSXS": 78
+   }
+  },
+  "7c325d53-de71-41cf-9f93-a0705b37cfbd": {
+   "title": "Forza Horizon 6",
+   "released": "2026-05-19",
+   "image": "https://media.rawg.io/media/games/d74/d744a3b0f6f0f0bc63f5ceb9b5e63230.jpeg",
+   "mc": null,
+   "article": "Forza Horizon 6",
+   "older": false,
+   "platforms": {
+    "PC": 90,
+    "XSXS": 90
+   }
+  },
+  "9f5a7be6-54b5-479f-825d-836e5abaac96": {
+   "title": "007 First Light",
+   "released": "2026-05-27",
+   "image": "https://media.rawg.io/media/games/86f/86f2dc1b9671f25a13ff92e069b51786.jpg",
+   "mc": "https://www.metacritic.com/game/007-first-light/",
+   "article": "007 First Light",
+   "older": false,
+   "platforms": {
+    "PC": 84,
+    "PS5": 87,
+    "XSXS": 88
+   }
+  },
+  "9da19a5c-8079-42ad-b78b-dbf9b7f1e4cc": {
+   "title": "Lego Batman: Legacy of the Dark Knight",
+   "released": "2026-05-22",
+   "image": "https://media.rawg.io/media/games/69a/69a6a1097f82210dbf8583f8e0d09123.jpg",
+   "mc": null,
+   "article": "Lego Batman: Legacy of the Dark Knight",
+   "older": false,
+   "platforms": {
+    "PC": 84,
+    "PS5": 83,
+    "XSXS": 86,
+    "NS2": 80
+   }
+  },
+  "e3757faf-7d03-4918-a081-9f20537f9579": {
+   "title": "Tomb Raider: Legacy of Atlantis",
+   "released": "2027-02-12",
+   "image": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
+   "mc": null
+  },
+  "9546ffc2-3a33-459c-b35f-e98b3a2b1131": {
+   "title": "Mario Tennis: Fever",
+   "released": "2026-02-12",
+   "image": null,
+   "mc": "https://www.metacritic.com/game/mario-tennis-fever/",
+   "article": "Mario Tennis Fever",
+   "older": false,
+   "platforms": {
+    "All": 76
+   }
+  },
+  "aabaecf8-96bf-4957-b468-f97756488d01": {
+   "title": "Subnautica 2",
+   "released": "2026-05-14",
+   "image": "https://media.rawg.io/media/screenshots/b91/b9131d5b6c456a3417ebd5abb83a1eed.jpg",
+   "mc": null,
+   "article": "Subnautica 2",
+   "older": false
+  },
+  "69ecaff6-79e8-41fa-83f9-9acf8cff9f63": {
+   "title": "Dragon Quest VII Reimagined",
+   "released": "2026-02-05",
+   "image": "https://media.rawg.io/media/screenshots/bff/bffdba5be1fff8265e01ab0e08d7cca8.jpg",
+   "mc": null,
+   "article": "Dragon Quest VII",
+   "older": true,
+   "platforms": {
+    "PS": 78,
+    "3DS": 81
+   }
+  },
+  "1cd7b7f2-97b1-421f-8de6-4e64f3c42b27": {
+   "title": "The Blood Of Dawnwalker",
+   "released": "2026-09-03",
+   "image": "https://media.rawg.io/media/games/319/319d18680fd0233e0ff724f234c97d17.jpg",
+   "mc": "https://www.metacritic.com/game/the-blood-of-dawnwalker/",
+   "article": "The Blood of Dawnwalker",
+   "older": false,
+   "platforms": {
+    "PC": 84,
+    "PS5": 83,
+    "XSXS": 84
+   }
+  },
+  "4e47a2a1-4d82-4d11-aa06-84263c514a38": {
+   "title": "Marvel Tokon: Fighting Souls",
+   "released": "2026-08-06",
+   "image": "https://media.rawg.io/media/screenshots/4ba/4ba7897954c31431c9b38cf18b9e9fdf.jpeg",
+   "mc": null,
+   "article": "Marvel Tōkon: Fighting Souls",
+   "older": false,
+   "platforms": {
+    "PC": 82,
+    "PS5": 85
+   }
+  },
+  "946ff972-d2e9-4dfb-bec3-7a84357acbec": {
+   "title": "Monster Hunter Stories 3: Twisted Reflection",
+   "released": "2026-03-13",
+   "image": "https://media.rawg.io/media/screenshots/880/880bec24bf308de14746c9966e09d719.jpg",
+   "mc": null,
+   "article": "Monster Hunter Stories 3: Twisted Reflection",
+   "older": false,
+   "platforms": {
+    "NS2": 82,
+    "PC": 87,
+    "PS5": 86,
+    "XSX": 86
+   }
+  },
+  "b8f8c6b9-9085-4a89-bdc4-a118893b63dd": {
+   "title": "Resonance: A Plague Tale Legacy",
+   "released": "2026-08-27",
+   "image": "https://media.rawg.io/media/games/c55/c55cc53bdf3cc4ee6f0a39f3c8b1dca7.jpg",
+   "mc": "https://www.metacritic.com/game/resonance-a-plague-tale-legacy/",
+   "article": "Resonance: A Plague Tale Legacy",
+   "older": false,
+   "platforms": {
+    "PC": 85,
+    "PS5": 78,
+    "XSXS": 83
+   }
+  }
+ }
+}
