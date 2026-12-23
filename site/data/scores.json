@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-23T04:39:38+00:00",
+ "checkedAt": "2026-12-23T21:34:46+00:00",
  "games": {
   "0ffeefae-1438-4a8a-b7e1-d41b278c1615": {
    "title": "Grand Theft Auto VI",
@@ -418,8 +418,7 @@
    "article": "Grand Theft Auto VI",
    "older": false,
    "platforms": {
-    "PS5": 98,
-    "XSXS": 99
+    "All": 98
    }
   },
   "e8ee0aaf-d35b-406c-8d75-bb78043d7152": {
@@ -601,7 +600,12 @@
    "mc": null
   },
   "eba6d7a3-e27b-4ec7-89cb-b248a474c83c": {
-   "title": "Fire Emblem: Fortunes Weaving"
+   "title": "Fire Emblem: Fortunes Weave",
+   "article": "Fire Emblem: Fortune's Weave",
+   "older": false,
+   "platforms": {
+    "All": 89
+   }
   },
   "b1715b46-5b56-4582-98c4-6cf9a62b1d3e": {
    "title": "Ace Combat 8: Wings of Theve",
