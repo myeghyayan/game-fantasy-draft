@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T18:08:31+00:00",
+ "checkedAt": "2026-12-26T18:52:59+00:00",
  "games": {
   "0ffeefae-1438-4a8a-b7e1-d41b278c1615": {
    "title": "Grand Theft Auto VI",
@@ -823,6 +823,156 @@
     "PS5": 78,
     "XSXS": 83
    }
+  },
+  "2155a97e-3b3f-465f-b0fb-3c6a01adb8ac": {
+   "title": "God of War Laufey",
+   "article": "God of War Laufey",
+   "older": false
+  },
+  "b46a2a6a-51cd-49ee-8235-c319deaf40a1": {
+   "title": "Final Fantasy VII: Revelation",
+   "article": "Final Fantasy VII Revelation",
+   "older": false
+  },
+  "d74f50ff-6d46-4fb7-a2d7-8e1541c1934d": {
+   "title": "Judas",
+   "article": "Judas (video game)",
+   "older": false
+  },
+  "f8d5b1a4-34a7-45f5-a035-2698c53866d8": {
+   "title": "Fable",
+   "article": "Fable (2027 video game)",
+   "older": false
+  },
+  "65e3f155-d07a-4b39-9f21-aff68775f3aa": {
+   "title": "Persona 4 Revival"
+  },
+  "b6619ae7-21ec-404e-a6de-6d956dfe7210": {
+   "title": "Metroid Ravenous",
+   "article": "Metroid Ravenous",
+   "older": false
+  },
+  "113ec3db-4173-47c9-a8ac-feff1fb8feb3": {
+   "title": "The Witcher 3: Songs of the Past"
+  },
+  "2882989b-5108-448c-8ae7-ff5b540e2ac2": {
+   "title": "Resident Evil Veronica",
+   "article": "Resident Evil Veronica",
+   "older": false
+  },
+  "09e41e1f-6e19-4dff-ab41-012f484280d4": {
+   "title": "monster hunter wilds: ascendance"
+  },
+  "c482c679-ee4b-4e0e-9bb1-9ddce05a6064": {
+   "title": "the talos principle III"
+  },
+  "e45483d2-7d4c-4ee5-a204-6508d91c5a7c": {
+   "title": "kirby and the world beyond",
+   "article": "Kirby and the World Beyond",
+   "older": false
+  },
+  "58aebd78-8d9c-414d-9802-6c26c729f3b8": {
+   "title": "armored core: prisoners vigil"
+  },
+  "65e8955d-37a5-4450-b2ff-ff95381dc982": {
+   "title": "Resident Evil Requiem: Echoes of Spencer"
+  },
+  "c4981ca5-a05b-44fe-b9e4-6055bd6eebe5": {
+   "title": "Metro 2039",
+   "article": "Metro 2039",
+   "older": false
+  },
+  "54dd4d7b-1230-4e7a-aebf-220e56b0011b": {
+   "title": "Xenoblade Genesis"
+  },
+  "772b3872-6775-4619-8d5e-59102abc2cfb": {
+   "title": "Wo Long 2: Wings of Ember",
+   "article": "Wo Long 2: Wings of Ember",
+   "older": false
+  },
+  "c11efa0c-1630-4154-828b-f8907e98d5a7": {
+   "title": "Stranger Than Heaven",
+   "article": "Stranger Than Heaven",
+   "older": false
+  },
+  "1cc172c2-1844-409f-be15-ead8cc1db33c": {
+   "title": "Tomb Raider: Legacy of Atlantis",
+   "article": "Tomb Raider: Legacy of Atlantis",
+   "older": false
+  },
+  "93ba072b-574b-4cde-a724-2e6122bb9873": {
+   "title": "machinarium 2",
+   "article": "Machinarium 2",
+   "older": false
+  },
+  "81cf41bd-5ff8-4887-9dbb-be5dd2c30142": {
+   "title": "injustice 3"
+  },
+  "e65f71f7-d4fe-47c7-a52f-94cfb8f49352": {
+   "title": "cassette beasts 2002"
+  },
+  "3aad1aa0-4dcc-471c-9efb-a1036f5c37ea": {
+   "title": "The Duskbloods",
+   "article": "The Duskbloods",
+   "older": false
+  },
+  "399033ed-9316-4c9c-ad08-ac31ace70917": {
+   "title": "mega man: dual override",
+   "article": "Mega Man: Dual Override",
+   "older": false
+  },
+  "57df6696-a143-41c7-890b-a1ab5bf6d486": {
+   "title": "Spyro: A Realm Beyond",
+   "article": "Spyro: A Realm Beyond",
+   "older": false
+  },
+  "31f091d2-e099-4668-880d-489cecc52893": {
+   "title": "No Rest for the Wicked",
+   "article": "No Rest for the Wicked (video game)",
+   "older": true
+  },
+  "fc5779df-b505-43b3-98ed-84184b7151d7": {
+   "title": "Kena: Scars of Kosmora"
+  },
+  "b7750dfd-f643-4950-96e8-0f0fd6903378": {
+   "title": "Kingdom Hearts IV",
+   "article": "Kingdom Hearts IV",
+   "older": false
+  },
+  "268ec1a0-ea72-4053-a588-09b4c12b2d5f": {
+   "title": "Witchbrook",
+   "article": "Witchbrook",
+   "older": false
+  },
+  "14671f4c-99e3-45f6-9600-f39c28b8c70a": {
+   "title": "dangonronpa 2x2"
+  },
+  "b8626875-5095-4602-8f84-af000979b12a": {
+   "title": "atelier karia: the night kingdom and guide of memories"
+  },
+  "75eb0639-d345-4c4e-9565-e83eb42f7c77": {
+   "title": "bloodstained: scarlet engagement"
+  },
+  "c5a5172c-6203-4b85-82a9-d9d538982b64": {
+   "title": "pokemon winds/waves",
+   "article": "Pokémon Winds and Waves",
+   "older": false
+  },
+  "c9630a27-6118-4645-8581-5efb5e65ec40": {
+   "title": "Exodus (Archetype Entertainment)"
+  },
+  "218ee5e3-6205-4b13-81bf-027af83b21e5": {
+   "title": "Until Dawn 2",
+   "article": "Until Dawn 2",
+   "older": false
+  },
+  "66e01b71-584e-430f-a129-b5bc92c18951": {
+   "title": "romancing saga 3: destinies united"
+  },
+  "57fece2c-64ed-4c87-b1c0-ac2cfab7e5ad": {
+   "title": "Out of Words",
+   "article": "Out of Words",
+   "older": false
   }
  }
 }
