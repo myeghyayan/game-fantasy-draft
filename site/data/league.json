@@ -1,10 +1,362 @@
 {
- "rev": 77,
+ "rev": 123,
  "name": "Fantasy Game Draft",
  "seasons": [
   {
-   "year": 2026,
+   "year": 2027,
    "phase": "season",
+   "rounds": 12,
+   "snake": true,
+   "timer": 120,
+   "drop": 2,
+   "missing": "zero",
+   "players": [
+    {
+     "id": "63788b88-b133-4286-83c6-37dbba624404",
+     "name": "Cole",
+     "color": 0
+    },
+    {
+     "id": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "name": "Matt",
+     "color": 1
+    },
+    {
+     "id": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "name": "Clay",
+     "color": 2
+    }
+   ],
+   "picks": [
+    {
+     "pid": "2155a97e-3b3f-465f-b0fb-3c6a01adb8ac",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "God of War Laufey",
+     "rawg": 1018045,
+     "released": "2027-05-20",
+     "image": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
+     "override": null
+    },
+    {
+     "pid": "b46a2a6a-51cd-49ee-8235-c319deaf40a1",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "Final Fantasy VII: Revelation",
+     "rawg": 1018090,
+     "released": "2027-04-08",
+     "image": "https://media.rawg.io/media/games/75c/75c97cd1d18ab97cf21bf0bd8a4ef205.jpg",
+     "override": null
+    },
+    {
+     "pid": "d74f50ff-6d46-4fb7-a2d7-8e1541c1934d",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Judas",
+     "rawg": 892899,
+     "released": "2027-12-31",
+     "image": "https://media.rawg.io/media/games/a07/a077e6994650e9e5d55cfe70cc9b478a.jpg",
+     "override": null
+    },
+    {
+     "pid": "f8d5b1a4-34a7-45f5-a035-2698c53866d8",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Fable",
+     "rawg": 471026,
+     "released": "2027-02-23",
+     "image": "https://media.rawg.io/media/games/e06/e06a04ece5555c8c15a7c68e22649f0c.jpg",
+     "override": null
+    },
+    {
+     "pid": "65e3f155-d07a-4b39-9f21-aff68775f3aa",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "Persona 4 Revival",
+     "rawg": 1015575,
+     "released": "2027-02-18",
+     "image": "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg",
+     "override": null
+    },
+    {
+     "pid": "b6619ae7-21ec-404e-a6de-6d956dfe7210",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "Metroid Ravenous",
+     "rawg": 1019941,
+     "released": "2027-01-28",
+     "image": "https://media.rawg.io/media/games/582/5821d65020c1ac624d985d20e966765f.jpg",
+     "override": null
+    },
+    {
+     "pid": "113ec3db-4173-47c9-a8ac-feff1fb8feb3",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "The Witcher 3: Songs of the Past",
+     "rawg": 1018013,
+     "released": "2027-12-31",
+     "image": "https://media.rawg.io/media/screenshots/472/472189e44b839e676ba32c56f01dd1c5.jpg",
+     "override": null
+    },
+    {
+     "pid": "2882989b-5108-448c-8ae7-ff5b540e2ac2",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "Resident Evil Veronica",
+     "rawg": 1018093,
+     "released": "2027-12-31",
+     "image": "https://media.rawg.io/media/screenshots/a4d/a4dbcf8ae366d3284ff632227d6e86e2.jpg",
+     "override": null
+    },
+    {
+     "pid": "09e41e1f-6e19-4dff-ab41-012f484280d4",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "monster hunter wilds: ascendance",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "c482c679-ee4b-4e0e-9bb1-9ddce05a6064",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "the talos principle III",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "e45483d2-7d4c-4ee5-a204-6508d91c5a7c",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "kirby and the world beyond",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "58aebd78-8d9c-414d-9802-6c26c729f3b8",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "armored core: prisoners vigil",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "65e8955d-37a5-4450-b2ff-ff95381dc982",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "Resident Evil Requiem: Echoes of Spencer",
+     "rawg": 1021183,
+     "released": "2027-03-19",
+     "image": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
+     "override": null
+    },
+    {
+     "pid": "c4981ca5-a05b-44fe-b9e4-6055bd6eebe5",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "Metro 2039",
+     "rawg": 1017176,
+     "released": "2027-02-04",
+     "image": "https://media.rawg.io/media/games/4a5/4a5865eca8376e08a8e31ce278b5248f.jpg",
+     "override": null
+    },
+    {
+     "pid": "54dd4d7b-1230-4e7a-aebf-220e56b0011b",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Xenoblade Genesis",
+     "rawg": 1018133,
+     "released": null,
+     "image": "https://media.rawg.io/media/screenshots/0df/0df09abc638e126e010f34f0dcb3c00a.jpg",
+     "override": null
+    },
+    {
+     "pid": "772b3872-6775-4619-8d5e-59102abc2cfb",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Wo Long 2: Wings of Ember",
+     "rawg": 1021532,
+     "released": "2027-03-04",
+     "image": "https://media.rawg.io/media/screenshots/153/1539bc00fa7b560b2bab7b5c6b8914b5.jpg",
+     "override": null
+    },
+    {
+     "pid": "c11efa0c-1630-4154-828b-f8907e98d5a7",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "Stranger Than Heaven",
+     "rawg": 1018094,
+     "released": "2027-01-15",
+     "image": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
+     "override": null
+    },
+    {
+     "pid": "1cc172c2-1844-409f-be15-ead8cc1db33c",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "Tomb Raider: Legacy of Atlantis",
+     "rawg": 1015421,
+     "released": "2027-02-12",
+     "image": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
+     "override": null
+    },
+    {
+     "pid": "93ba072b-574b-4cde-a724-2e6122bb9873",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "machinarium 2",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "81cf41bd-5ff8-4887-9dbb-be5dd2c30142",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "injustice 3",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "e65f71f7-d4fe-47c7-a52f-94cfb8f49352",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "cassette beasts 2002",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "3aad1aa0-4dcc-471c-9efb-a1036f5c37ea",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "The Duskbloods",
+     "rawg": 1000578,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "399033ed-9316-4c9c-ad08-ac31ace70917",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "mega man: dual override",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "57df6696-a143-41c7-890b-a1ab5bf6d486",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "Spyro: A Realm Beyond",
+     "rawg": 1018103,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "31f091d2-e099-4668-880d-489cecc52893",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "No Rest for the Wicked",
+     "rawg": 973539,
+     "released": "2027-03-31",
+     "image": "https://media.rawg.io/media/games/209/209e902168fcde856bd22a1bda90013e.jpg",
+     "override": null
+    },
+    {
+     "pid": "fc5779df-b505-43b3-98ed-84184b7151d7",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "Kena: Scars of Kosmora",
+     "rawg": 1015972,
+     "released": "2027-12-31",
+     "image": "https://media.rawg.io/media/screenshots/3a3/3a3855e1b5218c02ab038dcb873eacde.jpg",
+     "override": null
+    },
+    {
+     "pid": "b7750dfd-f643-4950-96e8-0f0fd6903378",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Kingdom Hearts IV",
+     "rawg": 768034,
+     "released": null,
+     "image": "https://media.rawg.io/media/screenshots/559/55921ffbe8beba576464a2c5aa4fdf1f.jpg",
+     "override": null
+    },
+    {
+     "pid": "268ec1a0-ea72-4053-a588-09b4c12b2d5f",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Witchbrook",
+     "rawg": 482919,
+     "released": null,
+     "image": "https://media.rawg.io/media/screenshots/a08/a08e9ae9cd49a82e84e3e231c894119c.jpg",
+     "override": null
+    },
+    {
+     "pid": "14671f4c-99e3-45f6-9600-f39c28b8c70a",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "dangonronpa 2x2",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "b8626875-5095-4602-8f84-af000979b12a",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "atelier karia: the night kingdom and guide of memories",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "75eb0639-d345-4c4e-9565-e83eb42f7c77",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "bloodstained: scarlet engagement",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "c5a5172c-6203-4b85-82a9-d9d538982b64",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "pokemon winds/waves",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "c9630a27-6118-4645-8581-5efb5e65ec40",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Exodus (Archetype Entertainment)",
+     "rawg": 973389,
+     "released": "2027-04-07",
+     "image": "https://media.rawg.io/media/screenshots/c78/c786d190185de97aa21a0ed1ababd3d3.jpg",
+     "override": null
+    },
+    {
+     "pid": "218ee5e3-6205-4b13-81bf-027af83b21e5",
+     "player": "659463b2-15c0-40bc-a82c-402793a368cb",
+     "title": "Until Dawn 2",
+     "rawg": 1018058,
+     "released": "2027-01-28",
+     "image": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
+     "override": null
+    },
+    {
+     "pid": "66e01b71-584e-430f-a129-b5bc92c18951",
+     "player": "7c0ae775-9b01-4962-a949-9ab4d88f83cd",
+     "title": "romancing saga 3: destinies united",
+     "rawg": null,
+     "released": null,
+     "image": null,
+     "override": null
+    },
+    {
+     "pid": "57fece2c-64ed-4c87-b1c0-ac2cfab7e5ad",
+     "player": "63788b88-b133-4286-83c6-37dbba624404",
+     "title": "Out of Words",
+     "rawg": 1005412,
+     "released": null,
+     "image": "https://media.rawg.io/media/screenshots/036/036d19dfb20fddca881ab7d81ed159d0.jpg",
+     "override": null
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "phase": "final",
    "rounds": 12,
    "snake": true,
    "timer": 90,
@@ -429,7 +781,7 @@
     }
    ],
    "imported": true,
-   "sealed": true
+   "sealed": false
   },
   {
    "year": 2025,
